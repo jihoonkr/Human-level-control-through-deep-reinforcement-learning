@@ -135,4 +135,4 @@ Single RTX 2080 Ti is used for the results below. (Thanks to [@JKeun](https://gi
 ```
 
 ## Author
-Jihoon Kim ([@k-jihoon](https://github.com/k-jihoon))
+Jihoon Kim ([@jihoonkr](https://github.com/jihoonkr))
